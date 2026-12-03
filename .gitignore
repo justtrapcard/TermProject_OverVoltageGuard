@@ -10,3 +10,4 @@
 *.hex
 *\[*\]*
 *.pdsbak
+*.workspace
