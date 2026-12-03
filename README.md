@@ -26,3 +26,8 @@ STM32F103RB(Nucleo-F103RB) 기반의 **과전압 자동 감지 및 20 kHz PWM �
 
 ## 4. 시연 동영상
 - **YouTube:** [링크 입력] (공개 방식: 일부 공개 / 전체 공개)
+
+## 저장소 구성
+- `Core/Src/main.c`: HAL 기반 메인 펌웨어 (USER CODE 영역 준수, RM0008 계산 근거 주석 포함)
+- `OverVoltageGuard.pdsprj`: Proteus STM32F103C8 시뮬레이션 프로젝트
+- `docs/`: 회로도 내보내기 파일 및 AD2 실측 파형 캡처 (`그림 5-1` ~ `5-3`)
