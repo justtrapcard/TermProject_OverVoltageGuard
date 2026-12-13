@@ -25,7 +25,7 @@ STM32F103RB(Nucleo-F103RB) 기반의 **과전압 자동 감지 및 20 kHz PWM �
   - *참고:* Proteus `STM32F103C8` 모델의 시뮬레이터 제약(LSI/IWDG 동기화 및 `PC13` 핀)으로 인해 시뮬레이션 빌드(`USE_PROTEUS_C8`)에서는 `IWDG`를 제외하고 복구 버튼을 `PB12`로 매핑합니다.
 
 ## 4. 시연 동영상
-- **YouTube:** [링크 입력] (공개 방식: 일부 공개 / 전체 공개)
+- **YouTube:** (https://youtu.be/oBuCwJG3xS8) (공개 방식: 일부 공개)
 
 ## 저장소 구성
 - `Core/Src/main.c`: HAL 기반 메인 펌웨어 (USER CODE 영역 준수, RM0008 계산 근거 주석 포함)
